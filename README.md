@@ -1,6 +1,6 @@
 ## 《我阿嬤都比你會測試》範例程式碼
 
-<a href="https://www.tenlong.com.tw/products/9786264144476"><img src="https://www.drmaster.com.tw/Cover/big/MP22563.jpg" alt="《我阿嬤都比你會測試》封面，前往天瓏購書" width="140"></a>
+<a href="https://www.tenlong.com.tw/products/9786264144476"><img src="https://raw.githubusercontent.com/grandma-test-lab/grandma-tests-better/master/Resources/first-edition-cover.jpg" alt="《我阿嬤都比你會測試》封面，前往天瓏購書" width="140"></a>
 
 這本書的範例已經搬到「阿嬤的測試實驗室」。書上印的 GitHub 網址仍然可以使用，也可以直接從這裡開啟。
 
